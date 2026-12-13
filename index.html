@@ -1,0 +1,364 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Itachi | Joggers, jorts and tees</title>
+<meta name="description" content="Itachi clothing: joggers, jorts, jean jorts, plain tees and body hug tees in black, grey, brown, white and pink.">
+<meta name="theme-color" content="#111111">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=UnifrakturMaguntia&family=Shippori+Mincho+B1:wght@800&family=Zen+Kaku+Gothic+New:wght@400;700&display=swap">
+<style>
+:root{
+  --ink:#111111;
+  --ivory:#F3EEE3;
+  --stone:#E6E0D2;
+  --card:#FAF8F2;
+  --art:#E2DCCD;
+  --red:#B3262E;
+  --muted:#4D493F;
+  --line:#CFC8B8;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}*{transition:none !important}}
+body{margin:0;font-family:'Zen Kaku Gothic New',system-ui,sans-serif;font-size:17px;line-height:1.55;color:var(--ink);background:var(--stone)}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.hero :focus-visible,.footer :focus-visible{outline-color:var(--ivory)}
+
+/* Top bar and hero */
+.hero{background:var(--ink);color:var(--ivory);min-height:92vh;display:flex;flex-direction:column}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px clamp(20px,5vw,56px)}
+.bar .mini{font-family:'UnifrakturMaguntia',serif;font-size:34px;text-decoration:none;line-height:1}
+.bar nav{display:flex;gap:24px}
+.bar nav a{text-decoration:none;padding:10px 2px}
+.bar nav a:hover{text-decoration:underline;text-underline-offset:6px}
+.hero-body{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:24px 20px 72px}
+.wordmark{margin:0;font-family:'UnifrakturMaguntia','Old English Text MT',serif;font-weight:400;font-size:clamp(110px,24vw,290px);line-height:1.05}
+.rule{display:flex;align-items:center;gap:16px;margin:4px 0 14px}
+.rule i{display:block;width:clamp(60px,12vw,170px);height:2px;background:var(--red)}
+.rule b{display:block;width:10px;height:10px;background:var(--red);transform:rotate(45deg)}
+.kana{font-family:'Shippori Mincho B1','Hiragino Mincho ProN','Yu Mincho',serif;font-weight:800;font-size:clamp(28px,5vw,58px);letter-spacing:.4em;padding-left:.4em;margin:0}
+.tagline{margin:36px 0 28px;max-width:34ch;font-size:19px;color:rgba(243,238,227,.88)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 28px;border:0;border-radius:3px;font:700 17px 'Zen Kaku Gothic New',system-ui,sans-serif;cursor:pointer;text-decoration:none}
+.btn-light{background:var(--ivory);color:var(--ink)}
+.btn-light:hover{background:var(--red);color:var(--ivory)}
+
+/* Shop */
+.wrap{max-width:1200px;margin:0 auto;padding:0 clamp(20px,5vw,40px)}
+.shop{padding:72px 0 40px}
+.shop h2,.how h2{margin:0 0 8px;font-size:clamp(28px,4vw,40px);line-height:1.15}
+.lead{margin:0 0 28px;color:var(--muted);max-width:60ch}
+.filters{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:32px}
+.chip{min-height:44px;padding:0 18px;border:1.5px solid var(--ink);border-radius:999px;background:transparent;color:var(--ink);font:400 16px 'Zen Kaku Gothic New',system-ui,sans-serif;cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--ink);color:var(--ivory)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:28px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:6px;overflow:hidden;display:flex;flex-direction:column}
+.card[hidden]{display:none}
+.art{position:relative;background:var(--art);padding:24px 28px 8px}
+.art svg{display:block;width:100%;height:auto}
+.tag{position:absolute;top:16px;right:0;background:var(--red);color:var(--ivory);font-weight:700;font-size:17px;padding:7px 14px 7px 30px;clip-path:polygon(16px 0,100% 0,100% 100%,16px 100%,0 50%)}
+.tag::before{content:"";position:absolute;left:11px;top:50%;width:7px;height:7px;margin-top:-3.5px;border-radius:50%;background:var(--art)}
+.body{padding:20px 22px 24px;display:flex;flex-direction:column;gap:14px;flex:1}
+.body h3{margin:0;font-size:22px;line-height:1.2}
+.body p{margin:0;color:var(--muted);font-size:15.5px}
+.lab{display:block;margin:0 0 8px;font-size:15px;font-weight:700}
+.lab span{font-weight:400;color:var(--muted)}
+.swatches,.sizes{display:flex;flex-wrap:wrap;gap:10px}
+.sw{width:44px;height:44px;border-radius:50%;border:2px solid rgba(0,0,0,.35);cursor:pointer;padding:0;box-shadow:inset 0 0 0 3px var(--card)}
+.sw[aria-pressed="true"]{border-color:var(--ink);box-shadow:inset 0 0 0 3px var(--card),0 0 0 2px var(--ink)}
+.sz{min-width:48px;height:44px;padding:0 10px;border:1.5px solid var(--ink);border-radius:3px;background:transparent;color:var(--ink);font:700 16px 'Zen Kaku Gothic New',system-ui,sans-serif;cursor:pointer}
+.sz[aria-pressed="true"]{background:var(--ink);color:var(--ivory)}
+.order{margin-top:auto;width:100%;background:var(--ink);color:var(--ivory)}
+.order:hover{background:var(--red)}
+.status{min-height:1.4em;margin:0;font-size:15px;color:var(--red);font-weight:700}
+
+/* How to order */
+.how{padding:48px 0 88px}
+.how ol{margin:24px 0 0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px;counter-reset:s}
+.how li{counter-increment:s;border-top:2px solid var(--ink);padding-top:14px}
+.how li::before{content:counter(s);display:block;font-family:'UnifrakturMaguntia',serif;font-size:40px;line-height:1;color:var(--red);margin-bottom:6px}
+.how li strong{display:block;font-size:19px}
+.how li span{color:var(--muted);font-size:16px}
+
+/* Footer */
+.footer{background:var(--ink);color:var(--ivory);padding:56px 0 40px}
+.foot{display:flex;flex-wrap:wrap;gap:40px;justify-content:space-between;align-items:flex-start}
+.foot .mini{font-family:'UnifrakturMaguntia',serif;font-size:64px;line-height:1;margin:0}
+.foot .kana{font-size:20px;letter-spacing:.35em;padding-left:.35em;margin-top:6px}
+.contact{list-style:none;margin:0;padding:0;display:grid;gap:8px;font-size:17px}
+.contact a{text-underline-offset:4px}
+.small{margin:40px 0 0;font-size:14px;color:rgba(243,238,227,.7)}
+
+/* Garment art */
+.g{fill:var(--garment);stroke:rgba(0,0,0,.3);stroke-width:2}
+.sh{fill:url(#shade);stroke:none}
+.ln{fill:none;stroke:#000;stroke-opacity:.28;stroke-width:2;stroke-linecap:round}
+.cord{fill:none;stroke:var(--ink-on);stroke-width:4;stroke-linecap:round}
+.st{fill:none;stroke:var(--ink-on);stroke-opacity:.55;stroke-width:2;stroke-dasharray:5 4}
+.mark{font-family:'UnifrakturMaguntia',serif;fill:var(--ink-on)}
+.dot{fill:var(--ink-on);fill-opacity:.7}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="shade" gradientUnits="userSpaceOnUse" x1="30" y1="0" x2="270" y2="0">
+      <stop offset="0" stop-color="#000" stop-opacity=".26"/>
+      <stop offset=".24" stop-color="#000" stop-opacity=".02"/>
+      <stop offset=".5" stop-color="#000" stop-opacity=".26"/>
+      <stop offset=".76" stop-color="#000" stop-opacity=".02"/>
+      <stop offset="1" stop-color="#000" stop-opacity=".26"/>
+    </linearGradient>
+  </defs>
+</svg>
+
+<header class="hero">
+  <div class="bar">
+    <a class="mini" href="#top" aria-label="Itachi home">Itachi</a>
+    <nav aria-label="Main">
+      <a href="#shop">Shop</a>
+      <a href="#how">How to order</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+  <div class="hero-body" id="top">
+    <h1 class="wordmark">Itachi</h1>
+    <div class="rule" aria-hidden="true"><i></i><b></b><i></i></div>
+    <p class="kana" lang="ja">イタチ</p>
+    <p class="tagline">Joggers, jorts and tees in black, grey, brown, white and pink.</p>
+    <a class="btn btn-light" href="#shop">Shop the range</a>
+  </div>
+</header>
+
+<main>
+  <section class="shop" id="shop" aria-labelledby="shop-title">
+    <div class="wrap">
+      <h2 id="shop-title">The range</h2>
+      <p class="lead">Every piece comes in sizes S to XXL and five colors. Pick a color and size, then order on WhatsApp.</p>
+      <div class="filters" id="filters" role="group" aria-label="Filter by type"></div>
+      <div class="grid" id="grid"></div>
+    </div>
+  </section>
+
+  <section class="how" id="how" aria-labelledby="how-title">
+    <div class="wrap">
+      <h2 id="how-title">How to order</h2>
+      <ol>
+        <li><strong>Pick your piece</strong><span>Choose a color and a size on the item you want.</span></li>
+        <li><strong>Send your order</strong><span>Tap Order on WhatsApp. Your choices are filled into the message for you.</span></li>
+        <li><strong>Confirm and pay</strong><span>We confirm the price and delivery with you, then send it out.</span></li>
+      </ol>
+    </div>
+  </section>
+</main>
+
+<footer class="footer" id="contact">
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <p class="mini">Itachi</p>
+        <p class="kana" lang="ja">イタチ</p>
+      </div>
+      <ul class="contact" id="contact-list"></ul>
+    </div>
+    <p class="small" id="year-line"></p>
+  </div>
+</footer>
+
+<script>
+/* ============ EDIT THIS PART ============ */
+const CONFIG = {
+  brand: "Itachi",
+  currency: "₦",
+  whatsapp: "2349122800363",     // international format, no + or spaces, e.g. 2348012345678
+  phoneDisplay: "0912 280 0363", // how your phone number appears on the page
+  tiktok: "yourhandle"           // your TikTok handle, without the @
+};
+
+const SIZES = ["S", "M", "L", "XL", "XXL"];
+
+const COLORS = [
+  { name: "Black", hex: "#1B1B1B", ink: "#F3EEE3" },
+  { name: "Grey",  hex: "#8C9096", ink: "#111111" },
+  { name: "Brown", hex: "#6A4630", ink: "#F3EEE3" },
+  { name: "White", hex: "#F6F4EF", ink: "#111111" },
+  { name: "Pink",  hex: "#E9A3B6", ink: "#111111" }
+];
+
+/* price: put a number (for example 25000) or leave null to show an empty price tag */
+const PRODUCTS = [
+  { id: "joggers",   cat: "Joggers",       name: "Joggers",       blurb: "Relaxed joggers with a drawstring waist and ribbed cuffs.", price: null, art: "joggers" },
+  { id: "jorts",     cat: "Jorts",         name: "Jorts",         blurb: "Knee-length jorts with an easy fit.",                       price: null, art: "jorts" },
+  { id: "jeanjorts", cat: "Jean jorts",    name: "Jean jorts",    blurb: "Denim-style jorts with a cuffed hem.",                      price: null, art: "jeanjorts" },
+  { id: "plaintee",  cat: "Plain tees",    name: "Plain tee",     blurb: "A classic crew-neck tee with a straight fit.",              price: null, art: "tee" },
+  { id: "hugtee",    cat: "Body hug tees", name: "Body hug tee",  blurb: "A fitted tee that follows the shape of your body.",         price: null, art: "hugtee" }
+];
+/* ========================================= */
+
+const ART = {
+  joggers: `<svg viewBox="0 0 300 360" role="img" aria-label="Joggers"><g transform="translate(42,0) scale(.72)">
+    <path class="g" d="M52 58 L150 58 L150 196 C146 280 136 370 130 446 L70 446 C66 370 56 250 52 58 Z M248 58 L150 58 L150 196 C154 280 164 370 170 446 L230 446 C234 370 244 250 248 58 Z"/>
+    <path class="sh" d="M52 58 L150 58 L150 196 C146 280 136 370 130 446 L70 446 C66 370 56 250 52 58 Z M248 58 L150 58 L150 196 C154 280 164 370 170 446 L230 446 C234 370 244 250 248 58 Z"/>
+    <path class="ln" d="M150 62 L150 196 M54 68 C74 72 94 104 98 156 M246 68 C226 72 206 104 202 156"/>
+    <rect class="g" x="50" y="18" width="200" height="46" rx="9"/>
+    <rect class="sh" x="50" y="18" width="200" height="46" rx="9"/>
+    <path class="cord" d="M136 46 C128 80 122 96 126 122 M164 46 C172 80 178 96 174 122"/>
+    <rect class="g" x="68" y="446" width="64" height="44" rx="5"/><rect class="g" x="168" y="446" width="64" height="44" rx="5"/>
+    <path class="ln" d="M78 452V488 M88 452V488 M98 452V488 M108 452V488 M118 452V488 M178 452V488 M188 452V488 M198 452V488 M208 452V488 M218 452V488"/>
+    <text class="mark" x="100" y="250" text-anchor="middle" font-size="40">Itachi</text>
+  </g></svg>`,
+  jorts: `<svg viewBox="0 0 300 360" role="img" aria-label="Jorts">
+    <path class="g" d="M48 56 L150 56 L150 170 L140 310 L34 310 Z M150 56 L252 56 L266 310 L160 310 L150 170 Z"/>
+    <path class="sh" d="M48 56 L150 56 L150 170 L140 310 L34 310 Z M150 56 L252 56 L266 310 L160 310 L150 170 Z"/>
+    <rect class="g" x="48" y="20" width="204" height="38" rx="4"/>
+    <circle class="dot" cx="150" cy="39" r="7"/>
+    <path class="st" d="M150 58 L150 170 M58 70 Q96 78 104 118 M242 70 Q204 78 196 118 M36 296 L141 296 M159 296 L264 296"/>
+    <text class="mark" x="88" y="268" text-anchor="middle" font-size="30">Itachi</text>
+  </svg>`,
+  jeanjorts: `<svg viewBox="0 0 300 360" role="img" aria-label="Jean jorts">
+    <path class="g" d="M48 56 L150 56 L150 170 L140 310 L34 310 Z M150 56 L252 56 L266 310 L160 310 L150 170 Z"/>
+    <path class="sh" d="M48 56 L150 56 L150 170 L140 310 L34 310 Z M150 56 L252 56 L266 310 L160 310 L150 170 Z"/>
+    <rect class="g" x="48" y="20" width="204" height="38" rx="4"/>
+    <rect class="g" x="72" y="14" width="9" height="30" rx="2"/><rect class="g" x="145" y="14" width="9" height="30" rx="2"/><rect class="g" x="219" y="14" width="9" height="30" rx="2"/>
+    <circle class="dot" cx="150" cy="40" r="7"/>
+    <path class="st" d="M150 58 L150 150 Q150 168 134 164 M58 70 Q96 78 104 118 M242 70 Q204 78 196 118 M70 92 Q84 96 90 110 M230 92 Q216 96 210 110 M36 280 L141 280 M159 280 L264 280 M36 296 L141 296 M159 296 L264 296"/>
+    <circle class="dot" cx="104" cy="118" r="3.5"/><circle class="dot" cx="196" cy="118" r="3.5"/>
+    <text class="mark" x="88" y="248" text-anchor="middle" font-size="26">Itachi</text>
+  </svg>`,
+  tee: `<svg viewBox="0 0 300 360" role="img" aria-label="Plain tee"><g transform="translate(0,12)">
+    <path class="g" d="M95 20 Q150 58 205 20 L270 55 L250 112 L215 96 L215 322 L85 322 L85 96 L50 112 L30 55 Z"/>
+    <path class="sh" d="M95 20 Q150 58 205 20 L270 55 L250 112 L215 96 L215 322 L85 322 L85 96 L50 112 L30 55 Z"/>
+    <path class="g" d="M95 20 Q150 58 205 20" style="stroke-width:9;stroke-linecap:round;fill:none;stroke:var(--garment)"/>
+    <path class="ln" d="M85 96 Q92 80 100 66 M215 96 Q208 80 200 66"/>
+    <path class="st" d="M85 306 L215 306"/>
+    <text class="mark" x="180" y="118" text-anchor="middle" font-size="26">Itachi</text>
+  </g></svg>`,
+  hugtee: `<svg viewBox="0 0 300 360" role="img" aria-label="Body hug tee"><g transform="translate(0,22)">
+    <path class="g" d="M98 24 Q150 60 202 24 L254 54 L242 104 L214 94 C206 150 206 190 214 232 L214 300 L86 300 L86 232 C94 190 94 150 86 94 L58 104 L46 54 Z"/>
+    <path class="sh" d="M98 24 Q150 60 202 24 L254 54 L242 104 L214 94 C206 150 206 190 214 232 L214 300 L86 300 L86 232 C94 190 94 150 86 94 L58 104 L46 54 Z"/>
+    <path class="g" d="M98 24 Q150 60 202 24" style="stroke-width:9;stroke-linecap:round;fill:none;stroke:var(--garment)"/>
+    <path class="ln" d="M86 94 Q92 78 100 66 M214 94 Q208 78 200 66"/>
+    <path class="st" d="M86 286 L214 286"/>
+    <text class="mark" x="178" y="122" text-anchor="middle" font-size="24">Itachi</text>
+  </g></svg>`
+};
+
+const grid = document.getElementById("grid");
+const filters = document.getElementById("filters");
+
+function priceMarkup(p) {
+  if (p.price === null || p.price === undefined || p.price === "") {
+    return `<span class="tag" aria-label="Price not set yet">${CONFIG.currency} &mdash;</span>`;
+  }
+  return `<span class="tag">${CONFIG.currency}${Number(p.price).toLocaleString("en-NG")}</span>`;
+}
+
+function priceText(p) {
+  if (p.price === null || p.price === undefined || p.price === "") return "to be confirmed";
+  return CONFIG.currency + Number(p.price).toLocaleString("en-NG");
+}
+
+function cardMarkup(p) {
+  const first = COLORS[0];
+  const swatches = COLORS.map((c, i) =>
+    `<button type="button" class="sw" data-color="${c.name}" aria-label="${c.name}" aria-pressed="${i === 0}" style="background:${c.hex}"></button>`
+  ).join("");
+  const sizes = SIZES.map(s =>
+    `<button type="button" class="sz" data-size="${s}" aria-pressed="false">${s}</button>`
+  ).join("");
+  return `
+  <article class="card" data-id="${p.id}" data-cat="${p.cat}" data-color="${first.name}" data-size="">
+    <div class="art" style="--garment:${first.hex};--ink-on:${first.ink}">
+      ${ART[p.art]}
+      ${priceMarkup(p)}
+    </div>
+    <div class="body">
+      <h3>${p.name}</h3>
+      <p>${p.blurb}</p>
+      <div>
+        <span class="lab">Color: <span class="cname">${first.name}</span></span>
+        <div class="swatches">${swatches}</div>
+      </div>
+      <div>
+        <span class="lab">Size</span>
+        <div class="sizes">${sizes}</div>
+      </div>
+      <button type="button" class="btn order">Order on WhatsApp</button>
+      <p class="status" role="status" aria-live="polite"></p>
+    </div>
+  </article>`;
+}
+
+grid.innerHTML = PRODUCTS.map(cardMarkup).join("");
+
+/* Filter chips */
+const cats = ["All", ...PRODUCTS.map(p => p.cat)];
+filters.innerHTML = cats.map((c, i) =>
+  `<button type="button" class="chip" data-cat="${c}" aria-pressed="${i === 0}">${c}</button>`
+).join("");
+
+filters.addEventListener("click", e => {
+  const b = e.target.closest(".chip");
+  if (!b) return;
+  filters.querySelectorAll(".chip").forEach(x => x.setAttribute("aria-pressed", x === b));
+  grid.querySelectorAll(".card").forEach(card => {
+    card.hidden = !(b.dataset.cat === "All" || card.dataset.cat === b.dataset.cat);
+  });
+});
+
+/* Card interactions */
+grid.addEventListener("click", e => {
+  const card = e.target.closest(".card");
+  if (!card) return;
+  const product = PRODUCTS.find(p => p.id === card.dataset.id);
+  const status = card.querySelector(".status");
+
+  const sw = e.target.closest(".sw");
+  if (sw) {
+    const color = COLORS.find(c => c.name === sw.dataset.color);
+    card.dataset.color = color.name;
+    card.querySelectorAll(".sw").forEach(x => x.setAttribute("aria-pressed", x === sw));
+    card.querySelector(".cname").textContent = color.name;
+    const art = card.querySelector(".art");
+    art.style.setProperty("--garment", color.hex);
+    art.style.setProperty("--ink-on", color.ink);
+    return;
+  }
+
+  const sz = e.target.closest(".sz");
+  if (sz) {
+    card.dataset.size = sz.dataset.size;
+    card.querySelectorAll(".sz").forEach(x => x.setAttribute("aria-pressed", x === sz));
+    status.textContent = "";
+    return;
+  }
+
+  if (e.target.closest(".order")) {
+    if (!card.dataset.size) {
+      status.textContent = "Pick a size first.";
+      return;
+    }
+    if (/X/i.test(CONFIG.whatsapp)) {
+      status.textContent = "Add your WhatsApp number in the code to turn on ordering.";
+      return;
+    }
+    const msg = `Hello ${CONFIG.brand}, I would like to order: ${product.name}, color ${card.dataset.color}, size ${card.dataset.size}. Price: ${priceText(product)}.`;
+    window.open(`https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(msg)}`, "_blank", "noopener");
+    status.textContent = "";
+  }
+});
+
+/* Footer contact */
+const phoneHref = "tel:" + CONFIG.phoneDisplay.replace(/\s+/g, "");
+document.getElementById("contact-list").innerHTML = `
+  <li>Phone: <a href="${phoneHref}">${CONFIG.phoneDisplay}</a></li>
+  <li>WhatsApp: <a href="https://wa.me/${CONFIG.whatsapp}">Message us</a></li>
+  <li>TikTok: <a href="https://www.tiktok.com/@${CONFIG.tiktok}" target="_blank" rel="noopener">@${CONFIG.tiktok}</a></li>`;
+document.getElementById("year-line").textContent = "\u00A9 " + new Date().getFullYear() + " " + CONFIG.brand;
+</script>
+</body>
+</html>
